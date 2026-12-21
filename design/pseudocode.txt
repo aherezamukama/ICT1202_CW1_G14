@@ -1,0 +1,67 @@
+ICT 1202/1203 - PROGRAMMING FUNDAMENTALS
+COURSEWORK ONE: DECISION PROBLEMS
+
+GROUP: D-G14
+CASE: 9
+VERSION: C
+TITLE: MOBILE MONEY AGENT COMMISSION CALCULATOR
+
+START
+
+    SET CONSTANT MIN_AMOUNT = 1000
+    SET CONSTANT LOW_MAX = 50000
+    SET CONSTANT MEDIUM_MAX = 500000
+    SET CONSTANT MAX_AMOUNT = 2000000
+
+    SET CONSTANT DEP_LOW = 150
+    SET CONSTANT DEP_MEDIUM = 600
+    SET CONSTANT DEP_HIGH = 1500
+
+    SET CONSTANT WD_LOW = 250
+    SET CONSTANT WD_MEDIUM = 900
+    SET CONSTANT WD_HIGH = 2500
+
+    SET CONSTANT BILL_LOW = 100
+    SET CONSTANT BILL_MEDIUM = 400
+    SET CONSTANT BILL_HIGH = 1000
+
+    OUTPUT "Mobile Money Agent Commission Calculator"
+    OUTPUT "Mukono Mobile Money"
+    OUTPUT "Group D-G14 | Case 9 | Version C"
+
+    OUTPUT "Select transaction type"
+    OUTPUT "1. Deposit"
+    OUTPUT "2. Withdrawal"
+    OUTPUT "3. Bill Payment"
+
+    INPUT type
+
+    IF type is not a whole number OR type < 1 OR type > 3 THEN
+        OUTPUT "Invalid transaction type."
+        OUTPUT "Enter 1, 2 or 3."
+        STOP
+    END IF
+
+    OUTPUT "Enter transaction amount in UGX"
+
+    INPUT amount
+
+    IF amount is not a whole number OR amount < MIN_AMOUNT
+       OR amount > MAX_AMOUNT THEN
+
+        OUTPUT "Invalid transaction amount."
+        OUTPUT "Enter a whole number between 1000 and 2000000 UGX."
+        STOP
+
+    END IF
+
+    IF amount <= LOW_MAX THEN
+        SET band = "LOW"
+
+    ELSE IF amount <= MEDIUM_MAX THEN
+        SET band = "MEDIUM"
+
+    ELSE
+        SET band = "HIGH"
+
+    END IF
