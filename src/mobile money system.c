@@ -55,6 +55,37 @@ int main()
         printf("Rejected: Transaction type must be 1, 2 or 3.\n");
         return 1;
     }
+ // Print receipt after successful validation and calculation
+    printf("\n====================================\n");
+    printf("        MOBILE MONEY RECEIPT\n");
+    printf("====================================\n");
+
+    switch (transaction_type)
+    {
+        case DEPOSIT:
+            printf("Transaction type   : \tDeposit\n");
+            break;
+
+        case WITHDRAW:
+            printf("Transaction type   : \tWithdrawal\n");
+            break;
+
+        case BILL_PAYMENT:
+            printf("Transaction type   : \tBill Payment\n");
+            break;
+            
+        default:
+            printf("Transaction type   : \tUnknown\n");
+            break;
+    }
+    total = amount + commission;
+    
+    printf("Business name      : \t%s\n", input);
+    printf("Receipt number     : \t%d\n", receiptnumber);
+    printf("Transaction amount : \tUGX %d\n", amount);
+    printf("Agent's commission : \tUGX %d\n", commission);
+    printf("Total amount       : \tUGX %d\n", total);
+    printf("====================================\n");
 
     return 0;
 }
