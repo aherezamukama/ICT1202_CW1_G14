@@ -1,0 +1,8 @@
+Name:	Owor George William
+Reg.No  VU-BCD-2607-3554-DAY
+Role:	Problem Analyst
+What I produced:
+	-The Input Process Output table.
+My main commits 
+87b965d	Added an IPO table
+9231910	Added an improved version of the IPO table
