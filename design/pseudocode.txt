@@ -55,6 +55,20 @@ START
 
     END IF
 
+    OUTPUT "Enter receipt number"
+
+    INPUT receipt_number
+
+    IF receipt_number is not a whole number THEN
+        OUTPUT "Invalid receipt number."
+        OUTPUT "Enter a whole number."
+        STOP
+    END IF
+
+    OUTPUT "Enter business name"
+
+    INPUT business_name
+
     IF amount <= LOW_MAX THEN
         SET band = "LOW"
 
@@ -65,3 +79,47 @@ START
         SET band = "HIGH"
 
     END IF
+
+    IF type = 1 THEN
+        SET type_name = "Deposit"
+        IF band = "LOW" THEN
+            SET commission = DEP_LOW
+        ELSE IF band = "MEDIUM" THEN
+            SET commission = DEP_MEDIUM
+        ELSE
+            SET commission = DEP_HIGH
+        END IF
+
+    ELSE IF type = 2 THEN
+        SET type_name = "Withdrawal"
+        IF band = "LOW" THEN
+            SET commission = WD_LOW
+        ELSE IF band = "MEDIUM" THEN
+            SET commission = WD_MEDIUM
+        ELSE
+            SET commission = WD_HIGH
+        END IF
+
+    ELSE
+        SET type_name = "Bill Payment"
+        IF band = "LOW" THEN
+            SET commission = BILL_LOW
+        ELSE IF band = "MEDIUM" THEN
+            SET commission = BILL_MEDIUM
+        ELSE
+            SET commission = BILL_HIGH
+        END IF
+
+    END IF
+
+    SET total = amount + commission
+
+    OUTPUT "MOBILE MONEY RECEIPT"
+    OUTPUT "Transaction type: ", type_name
+    OUTPUT "Business name: ", business_name
+    OUTPUT "Receipt number: ", receipt_number
+    OUTPUT "Transaction amount: UGX ", amount
+    OUTPUT "Agent's commission: UGX ", commission
+    OUTPUT "Total amount: UGX ", total
+
+END
