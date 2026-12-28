@@ -1,0 +1,8 @@
+NAME :KWITONDA MOSES
+REG:VU-BSF-2607-1180-DAY
+ROLE:CODER 
+What i produced:
+ -I wrote the code for printing the receipt.
+My main commits:
+  5455e75 added row0_Kwitonda.png screenshot
+  4bd5727 added the print for receipt code
