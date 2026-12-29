@@ -1,0 +1,9 @@
+Name:	Asobola Jael
+Reg.No  VU-BCS-2607-4647-DAY
+Role:	Problem Analyst
+What I produced:
+	-The Version rules summary for case 9
+My main commits 
+0bddc8f	Added version rules summary
+5e6b2ad	Added a screenshot of a personal test
+
