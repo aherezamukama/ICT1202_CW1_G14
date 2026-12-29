@@ -1,0 +1,9 @@
+Name:         NIYOMULINZI PRINCE 
+Reg. number:   VU-BCS-2607-0163-DAY 
+Role:          Coder
+What I produced:
+  - Added row3_Niyomulinzi.png screenshot.
+  - Added constants and an input method for transaction type. 
+My main commits (short commit IDs): 
+5914e0f  Added row3_Niyomulinzi.png screenshot.
+6831605  Added constants and an input method for transaction type. 
