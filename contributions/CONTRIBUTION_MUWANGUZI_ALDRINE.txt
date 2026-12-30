@@ -1,0 +1,14 @@
+Name: MUWANGUZI ALDRINE
+
+Reg. number: VU-BSF-2607-2867-DAY
+
+Role: Flowchart Designer
+
+What I produced:
+- Designed and completed the program flowchart.
+- Committed the completed program flowchart to the group GitHub repository.
+- Conducted my individual Row 7 program test and committed the test evidence.
+
+My main commits:
+6f4b367 Add completed program flowchart
+4566924 Add Aldrine's individual Row 7 test evidence
