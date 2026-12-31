@@ -1,0 +1,9 @@
+Name: AHEREZA MUKAMA
+Reg no.: VU-BSF-2607-3465-DAY
+Role: Group leader and repository manager
+what i contributed:
+	- created the repository and invited all my members
+My main commits:
+31ce3c6 Add row5 Mukama's personal test
+860edee added test screenshot: Mukama
+
