@@ -1,0 +1,7 @@
+Name: Sserwadda Ibrahim
+Reg no.: VU-BBC-2607-4450-DAY
+Role: Tester
+What i contributed:
+	-added a design decision log
+My main commits:
+	3ec373c (HEAD -> main, origin/main, origin/HEAD) add the design decision log and the personal screenshot
