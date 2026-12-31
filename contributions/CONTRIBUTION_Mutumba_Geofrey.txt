@@ -1,0 +1,20 @@
+Name: Mutumba Geofrey
+Reg. number: VU-BBC-2607-2652-DAY
+Role: Pseudocode writer
+
+What I produced:
+
+1. The first part of the pseudocode (design/pseudocode.txt). It covers the
+constants, the transaction type and amount, the input checks and the amount
+bands. I consulted ChatGPT for guidance and wrote this part myself.
+
+2. The second part of the pseudocode (receipt number, business name,
+commission, total and receipt).
+
+3. My personal test, row 2: a withdrawal of UGX 50,000. I ran the program and
+took the screenshot. The commission was UGX 250, as expected.
+
+My main commits (short commit IDs):
+a11c1ea Add first part of the pseudocode
+83b815a Add second part of the pseudocode 
+da4e5a2 Add row 2 test screenshot

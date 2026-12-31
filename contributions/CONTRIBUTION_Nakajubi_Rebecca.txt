@@ -1,0 +1,16 @@
+Name:        NAKAJUBI REBECCA
+Reg. number:   VU-BSF-2607-3128-DAY 
+Role:          Coder
+
+What I produced:
+- Implemented input and validation for transaction amounts ranging from UGX 1,000 to UGX 2,000,000.
+- Implemented receipt number input and validation to reject non-integer values.
+- Added an input method for the business name.
+- Implemented agent commission calculation using switch statements and if-else conditions.
+- Applied named constants to determine transaction amount bands and corresponding commissions for deposits, withdrawals and bill payments.
+- Implemented error handling for invalid transaction types.
+
+My main commits:
+
+[56dea8b] Added transaction amount and receipt number validation, business name input and agent commission calculation.
+[aa62b34] Personal Test for Row 8
