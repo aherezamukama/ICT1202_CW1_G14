@@ -1,0 +1,7 @@
+Name: KIZITO STANLEY CONRAD
+Reg no.: VU-BCD-2607-4621-DAY
+Role: Tester
+What i produced:
+	-i added the screenshots of the test rows.
+My main commits
+14d1bff (HEAD -> main, origin/main, origin/HEAD) added the test screenshots and my personal screenshot
