@@ -75,17 +75,17 @@ int main()
             break;
             
         default:
-            printf("Transaction type   : \tUnknown\n");
+            printf("Transaction type   : Unknown\n");
             break;
     }
     total = amount + commission;
     
-    printf("Business name      : \t%s\n", input);
+    printf("Businessname      : \t%s\n", input);
     printf("Receipt number     : \t%d\n", receiptnumber);
-    printf("Transaction amount : \tUGX %d\n", amount);
-    printf("Agent's commission : \tUGX %d\n", commission);
-    printf("Total amount       : \tUGX %d\n", total);
-    printf("====================================\n");
+    printf("Transaction amount : \tUGX %d\n",  amount);
+    printf("Agent's commission : \tUGX %d\n",  commission);
+    printf("Total amount       : \tUGX %d\n",  total);
+    printf("====================================");
 
     return 0;
 }
